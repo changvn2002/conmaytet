@@ -1,14 +1,14 @@
 {
   "dependencies": {
-    "@dicebear/core": "9.4.3",
+    "@dicebear/core": "11.2.0",
     "@dicebear/initials": "9.4.3",
-    "@fontsource/baloo-2": "^5.3.0",
-    "@fontsource/be-vietnam-pro": "^5.3.0",
-    "cn": "^0.4.0",
-    "lucide-react": "^1.48.0",
-    "next": "16.4.2",
-    "react": "19.2.1",
-    "react-dom": "19.2.1"
+    "@fontsource/baloo-2": "^5.3.1",
+    "@fontsource/be-vietnam-pro": "^5.3.1",
+    "cn": "^0.5.2",
+    "lucide-react": "^1.90.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "description": "Còn Mấy Cái Tết Nữa? — nhập năm sinh của bạn và của bố mẹ để ước tính còn bao nhiêu cái Tết, bao nhiêu lần gặp bố mẹ theo bảng tuổi thọ Việt Nam (WHO). Kèm lưới tuần cuộc đời. Không cần đăng nhập, dữ liệu lưu ngay trên máy bạn.",
   "devDependencies": {
@@ -17,7 +17,7 @@
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^24.5.2",
-    "@types/react": "^19.2.2",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.2.2",
     "@vitest/coverage-v8": "^4.0.0",
     "eslint": "^9.39.0",
